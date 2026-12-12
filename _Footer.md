@@ -1,1 +1,1 @@
-![alt](url)https://github.com/AlperPe/Open-Core-CPU-Model-Task/blob/main/screenshot-2026-12-10-03:44:21.png
+![alt](https://github.com/AlperPe/Open-Core-CPU-Model-Task/blob/main/screenshot-2026-12-10-03:44:21.png)
